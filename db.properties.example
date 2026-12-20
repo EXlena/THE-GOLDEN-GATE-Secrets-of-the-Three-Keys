@@ -1,0 +1,6 @@
+# Salin menjadi db.properties lalu sesuaikan. Bila MySQL tidak tersambung, game memakai penyimpanan lokal (CSV).
+db.host=localhost
+db.port=3306
+db.name=goldengate
+db.user=root
+db.password=
