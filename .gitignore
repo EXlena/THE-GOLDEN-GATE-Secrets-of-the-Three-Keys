@@ -6,3 +6,22 @@ saves/
 settings.properties
 *.class
 *.log
+# Compiled Java files
+*.class
+*.jar
+
+# Maven
+target/
+
+# IDE
+nbproject/private/
+.idea/
+.vscode/
+
+# Configuration and secrets
+db.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db
